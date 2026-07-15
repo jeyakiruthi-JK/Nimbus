@@ -29,6 +29,14 @@ body{
     color:white;
     margin-bottom:20px;
 }
+footer{
+    position:fixed;
+    bottom:20px;
+    left:50px;
+    transform:translateX(-50%);
+    color:white;
+    font-size:14px;
+}
 .search-box{
     display:flex;
     align-items:center;
