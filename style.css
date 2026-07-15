@@ -31,9 +31,10 @@ body{
 }
 footer{
     position:fixed;
-    bottom:20px;
-    left:50px;
-    transform:translateX(-50%);
+    bottom:0px;
+    left:0px;
+    text-align:center;
+    padding:10px 0;
     color:white;
     font-size:14px;
 }
