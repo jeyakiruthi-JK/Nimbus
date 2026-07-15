@@ -2,7 +2,7 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'poppins',sans-serif;
+    font-family:'Poppins',sans-serif;
 }
 body{
     min-height:100vh;
@@ -246,7 +246,16 @@ transform:translateY(320px);
     opacity:0;
 
     animation:lightningFlash 3s infinite;
+}    
+@keyframes lightningFlash {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    15% { opacity: 0; }
+    20% { opacity: 1; }
+    25% { opacity: 0; }
+    100% { opacity: 0; }
 }
+
 @media (max-width: 480px) {
 
     .container{
@@ -275,7 +284,7 @@ transform:translateY(320px);
         font-size:32px;
     }
 
-    #weatherCard h3{
+    #weatherCard h1{
         font-size:24px;
     }
 

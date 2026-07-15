@@ -35,6 +35,7 @@ async function getWeather(){
         <p>💧Humidity:${data.main.humidity}%</p>
         <p>💨Wind:${data.wind.speed}m/s</p>
         <p>🌡️Pressure:${data.main.pressure}hPa</p>
+        </div>
         `;
         const weather=data.weather[0].main;
         const animation=document.getElementById("weatherAnimation");
